@@ -1,4 +1,3 @@
-index.html에는 압축 라이브러리 fflate가 들어 있습니다. fflate의 라이선스는 아래와 같습니다.
 index.html contains the compression library fflate (https://github.com/101arrowz/fflate), under this license:
 
 MIT License
